@@ -12,6 +12,12 @@ embedding network replaces the original MXNet model with a PyTorch ResNet50 back
 fine-tuned with triplet loss, which requires significantly less training data thanks to
 ImageNet pretraining.
 
+> **Looking for higher accuracy?** This repo also ships [`happywhale/`](happywhale/) — a
+> standalone embedder built on the 1st-place Kaggle *Happywhale* model (EfficientNetV2-M +
+> ArcFace, trained on tens of thousands of individuals). On our catalogue it lifted top-1
+> recall from ~7% to ~85%. It needs no Supabase/FastAPI — just `emb.embed("fin.jpg")`. See
+> [happywhale/README.md](happywhale/README.md).
+
 ---
 
 ## How it works
