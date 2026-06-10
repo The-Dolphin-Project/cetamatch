@@ -1,4 +1,4 @@
-# finFindR
+# CetaMatch
 
 Automated dorsal fin identification as a self-hosted REST API. Upload a photo of a
 dolphin (or other cetacean) dorsal fin and get back the closest matches from a
