@@ -1,5 +1,5 @@
 # happywhale embedder — minimal runtime deps
-torch>=2.2
+torch>=2.12.0
 timm>=1.0.0
 huggingface_hub>=0.23
 opencv-python-headless>=4.8
